@@ -1,0 +1,12 @@
+{
+  "products": [
+    { "id": "CR4356234", "name": "Widget A", "price": 100, "description": "Small widget" },
+    { "id": "CR4356235", "name": "Widget B", "price": 150, "description": "Medium widget" },
+    { "id": "CR4356236", "name": "Widget C", "price": 200, "description": "Large widget" },
+    { "id": "CR4356237", "name": "Widget D", "price": 120, "description": "Mini widget" },
+    { "id": "CR4356238", "name": "Widget E", "price": 180, "description": "Deluxe widget" },
+    { "id": "CR4356239", "name": "Widget F", "price": 90, "description": "Compact widget" },
+    { "id": "CR4356240", "name": "Widget G", "price": 220, "description": "Premium widget" }
+  ]
+}
+
